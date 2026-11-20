@@ -1,0 +1,54 @@
+[
+  {
+    "scene_number": 1,
+    "narration_text": "They say every town has one house that refuses to die. On Blackwood Ridge, it was the old Miller estate.",
+    "image_prompt": "Cinematic wide shot of a decrepit Victorian gothic mansion at midnight on a hill, overgrown dead trees, heavy volumetric mist, pale moonlight, photorealistic, 8k, eerie, cinematic lighting, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Rusted wrought iron gates, dead thorn bushes, decaying Victorian manor facade",
+    "lighting": "Cold pale moonlight filtering through stormy clouds",
+    "camera_angle": "Low-angle establishing wide shot",
+    "mood": "Atmospheric dread",
+    "estimated_duration_sec": 9.0,
+    "suggested_sfx": null,
+    "exact_duration_sec": 8.16
+  },
+  {
+    "scene_number": 2,
+    "narration_text": "For thirty years, no soul dared walk past the rusted iron gates after sundown. But tonight, Mark was desperate for answers.",
+    "image_prompt": "Mark, a 29-year-old man with dark disheveled hair, stubble, wearing a worn charcoal canvas jacket, standing outside rusted iron gates looking up at the mansion, photorealistic, 8k, cinematic horror film still, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, stubble, charcoal canvas jacket",
+    "environment_description": "Decayed iron gate overgrown with dead vines",
+    "lighting": "Dim street lamp from behind casting long sinister shadows",
+    "camera_angle": "Medium shot from behind character",
+    "mood": "Suspenseful curiosity",
+    "estimated_duration_sec": 11.0,
+    "suggested_sfx": null,
+    "exact_duration_sec": 9.768
+  },
+  {
+    "scene_number": 3,
+    "narration_text": "Equipped only with an audio recorder and a dim halogen flashlight, he pushed past the decaying oak doors.",
+    "image_prompt": "Mark, 29yo man in charcoal canvas jacket, pushing open a massive rotting oak front door into darkness, holding a glowing flashlight, photorealistic film still, 8k, dust particles floating in the air, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, charcoal canvas jacket",
+    "environment_description": "Foyer with peeling floral wallpaper, cracked hardwood floors, dust",
+    "lighting": "Single sharp halogen flashlight beam illuminating floating dust",
+    "camera_angle": "Over-the-shoulder medium shot",
+    "mood": "Claustrophobic tension",
+    "estimated_duration_sec": 10.0,
+    "suggested_sfx": null,
+    "exact_duration_sec": 7.416
+  },
+  {
+    "scene_number": 4,
+    "narration_text": "The air inside was freezing, thick with the scent of damp earth and rot.",
+    "image_prompt": "Dark abandoned hallway inside Victorian house, peeling wallpaper, antique rotting paintings on walls with scratched-out faces, cold fog rising from floorboards, 8k, photorealistic, cinematic horror, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Long dilapidated hallway with decaying walls and arched doorways",
+    "lighting": "Deep shadows with faint eerie blue rim light",
+    "camera_angle": "Symmetrical one-point perspective hallway shot",
+    "mood": "Unsettling decay",
+    "estimated_duration_sec": 8.0,
+    "suggested_sfx": null,
+    "exact_duration_sec": 5.16
+  }
+]

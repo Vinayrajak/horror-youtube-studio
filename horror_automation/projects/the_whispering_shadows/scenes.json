@@ -1,0 +1,122 @@
+[
+  {
+    "scene_number": 1,
+    "narration_text": "They say every town has one house that refuses to die. On Blackwood Ridge, it was the old Miller estate.",
+    "image_prompt": "Cinematic wide shot of a decrepit Victorian gothic mansion at midnight on a hill, overgrown dead trees, heavy volumetric mist, pale moonlight, photorealistic, 8k, eerie, cinematic lighting, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Rusted wrought iron gates, dead thorn bushes, decaying Victorian manor facade",
+    "lighting": "Cold pale moonlight filtering through stormy clouds",
+    "camera_angle": "Low-angle establishing wide shot",
+    "mood": "Atmospheric dread",
+    "estimated_duration_sec": 9.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 2,
+    "narration_text": "For thirty years, no soul dared walk past the rusted iron gates after sundown. But tonight, Mark was desperate for answers.",
+    "image_prompt": "Mark, a 29-year-old man with dark disheveled hair, stubble, wearing a worn charcoal canvas jacket, standing outside rusted iron gates looking up at the mansion, photorealistic, 8k, cinematic horror film still, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, stubble, charcoal canvas jacket",
+    "environment_description": "Decayed iron gate overgrown with dead vines",
+    "lighting": "Dim street lamp from behind casting long sinister shadows",
+    "camera_angle": "Medium shot from behind character",
+    "mood": "Suspenseful curiosity",
+    "estimated_duration_sec": 11.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 3,
+    "narration_text": "Equipped only with an audio recorder and a dim halogen flashlight, he pushed past the decaying oak doors.",
+    "image_prompt": "Mark, 29yo man in charcoal canvas jacket, pushing open a massive rotting oak front door into darkness, holding a glowing flashlight, photorealistic film still, 8k, dust particles floating in the air, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, charcoal canvas jacket",
+    "environment_description": "Foyer with peeling floral wallpaper, cracked hardwood floors, dust",
+    "lighting": "Single sharp halogen flashlight beam illuminating floating dust",
+    "camera_angle": "Over-the-shoulder medium shot",
+    "mood": "Claustrophobic tension",
+    "estimated_duration_sec": 10.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 4,
+    "narration_text": "The air inside was freezing, thick with the scent of damp earth and rot.",
+    "image_prompt": "Dark abandoned hallway inside Victorian house, peeling wallpaper, antique rotting paintings on walls with scratched-out faces, cold fog rising from floorboards, 8k, photorealistic, cinematic horror, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Long dilapidated hallway with decaying walls and arched doorways",
+    "lighting": "Deep shadows with faint eerie blue rim light",
+    "camera_angle": "Symmetrical one-point perspective hallway shot",
+    "mood": "Unsettling decay",
+    "estimated_duration_sec": 8.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 5,
+    "narration_text": "As the beam of his flashlight cut through the dust, he noticed wet footprints leading toward the cellar stairs—fresh footprints.",
+    "image_prompt": "Extreme close-up of dirty wooden floorboards showing wet muddy human footprints leading into a dark open cellar doorway, illuminated by flashlight, photorealistic, gritty 8k horror, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Wooden floorboards with damp grime, open trapdoor/cellar stairs in background",
+    "lighting": "Direct harsh flashlight beam",
+    "camera_angle": "High-angle close-up tracking shot",
+    "mood": "Sudden panic",
+    "estimated_duration_sec": 12.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 6,
+    "narration_text": "Every instinct screamed at him to run, yet his boots moved forward into the descent.",
+    "image_prompt": "Mark, 29yo man in charcoal canvas jacket, cautiously descending steep stone cellar stairs into pitch black darkness, flashlight shaking in hand, terrified tense facial expression, 8k, photorealistic, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, charcoal canvas jacket",
+    "environment_description": "Rough stone cellar walls covered in damp moss, narrow steps",
+    "lighting": "Harsh flashlight beam revealing damp textures",
+    "camera_angle": "Dutch tilt low angle looking up the stairs",
+    "mood": "Rising dread",
+    "estimated_duration_sec": 10.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 7,
+    "narration_text": "At the bottom of the steps, a single vintage rotary telephone sat on a rotting wooden table.",
+    "image_prompt": "A single black rotary telephone from the 1940s sitting on an old wooden workbench in a dark damp stone basement, cobwebs, photorealistic film still, 8k, mysterious horror atmosphere, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Stone basement with rusted pipes and chains hanging in shadows",
+    "lighting": "Dim spotlight beam on the telephone",
+    "camera_angle": "Medium eye-level shot",
+    "mood": "Surreal mystery",
+    "estimated_duration_sec": 10.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 8,
+    "narration_text": "Suddenly, in the pitch black silence, it began to ring.",
+    "image_prompt": "Close-up of the vintage rotary telephone vibrating violently, bells ringing, dust shaking off the dial, dramatic high-contrast horror lighting, 8k, photorealistic cinematic still, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Rotting table in dark cellar",
+    "lighting": "Flickering strobe-like dim light",
+    "camera_angle": "Extreme close up",
+    "mood": "Shocking suspense",
+    "estimated_duration_sec": 7.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 9,
+    "narration_text": "With shaking fingers, he lifted the receiver to his ear. A ragged, familiar voice whispered: 'Why did you come back to where we buried you?'",
+    "image_prompt": "Mark, 29yo man in charcoal canvas jacket, holding the vintage telephone receiver to his ear with trembling hand, pale face, wide shocked terrified eyes, shadows swallowing the background, 8k, photorealistic, 16:9",
+    "character_description": "Mark: 29yo man, dark disheveled hair, charcoal canvas jacket, pale skin",
+    "environment_description": "Dark cellar background blurred in bokeh",
+    "lighting": "Dramatic side lighting highlighting the terror in his eyes",
+    "camera_angle": "Tight close-up on character's face",
+    "mood": "Chilling realization",
+    "estimated_duration_sec": 14.0,
+    "suggested_sfx": null
+  },
+  {
+    "scene_number": 10,
+    "narration_text": "Mark turned around, and the flashlight beam hit the mirror on the wall. The reflection was empty.",
+    "image_prompt": "A cracked antique mirror on a cellar stone wall, illuminated by a flashlight beam from off-camera, but showing only the empty room with no human reflection, horrifying supernatural twist, photorealistic film still, 8k, 16:9",
+    "character_description": "N/A",
+    "environment_description": "Cracked ornate mirror hanging on stone wall",
+    "lighting": "Flashlight beam reflecting off dirty cracked glass",
+    "camera_angle": "Direct straight-on shot",
+    "mood": "Cosmic terror twist",
+    "estimated_duration_sec": 12.0,
+    "suggested_sfx": null
+  }
+]

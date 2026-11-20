@@ -1,0 +1,22 @@
+# Environment & Secrets
+.env
+*.env
+client_secrets.json
+youtube_token.pickle
+cloudflared.exe
+*.log
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Project generated renders and cache
+horror_automation/projects/*/output/*.mp4
+horror_automation/projects/*/audio/*.mp3
+horror_automation/projects/*/images/*.png
+horror_automation/projects/*/images/*.jpg
+horror_automation/.cache/
+
+# OS artifacts
+Thumbs.db
+.DS_Store

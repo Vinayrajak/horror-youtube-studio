@@ -1,0 +1,29 @@
+=== IMAGE PROMPTS FOR: e2e_horror_test ===
+
+--- Scene 01 ---
+Camera: Low-angle establishing wide shot | Mood: Atmospheric dread
+Prompt:
+Cinematic wide shot of a decrepit Victorian gothic mansion at midnight on a hill, overgrown dead trees, heavy volumetric mist, pale moonlight, photorealistic, 8k, eerie, cinematic lighting, 16:9
+
+Expected filename in images folder: scene_01.png (or .jpg)
+
+--- Scene 02 ---
+Camera: Medium shot from behind character | Mood: Suspenseful curiosity
+Prompt:
+Mark, a 29-year-old man with dark disheveled hair, stubble, wearing a worn charcoal canvas jacket, standing outside rusted iron gates looking up at the mansion, photorealistic, 8k, cinematic horror film still, 16:9
+
+Expected filename in images folder: scene_02.png (or .jpg)
+
+--- Scene 03 ---
+Camera: Over-the-shoulder medium shot | Mood: Claustrophobic tension
+Prompt:
+Mark, 29yo man in charcoal canvas jacket, pushing open a massive rotting oak front door into darkness, holding a glowing flashlight, photorealistic film still, 8k, dust particles floating in the air, 16:9
+
+Expected filename in images folder: scene_03.png (or .jpg)
+
+--- Scene 04 ---
+Camera: Symmetrical one-point perspective hallway shot | Mood: Unsettling decay
+Prompt:
+Dark abandoned hallway inside Victorian house, peeling wallpaper, antique rotting paintings on walls with scratched-out faces, cold fog rising from floorboards, 8k, photorealistic, cinematic horror, 16:9
+
+Expected filename in images folder: scene_04.png (or .jpg)

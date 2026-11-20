@@ -1,0 +1,155 @@
+=== 🎬 CHARACTER-LOCKED HORROR PROMPTS FOR: horror_story_project_2 ===
+INSTRUCTIONS FOR BING / LEONARDO / MIDJOURNEY:
+1. Generate Image 1 first to establish your Protagonist reference.
+2. For all subsequent scenes, copy the prompt below which includes the Character Reference Lock.
+3. Save/rename each generated image as scene_01.png, scene_02.png... into the images/ folder.
+============================================================
+
+[CHARACTER BIBLE]:
+N/A
+
+============================================================
+
+--- 📍 SCENE 01 ---
+Voiceover (Hindi): कुछ राज ऐसे होते हैं, जिन्हें जमीन में ही दफन रहना चाहिए था।
+Camera: Low angle establishing wide shot | Mood: Ancient dread | SFX: wind_howl
+Expected Filename: scene_01.png
+Copy-Paste Prompt:
+Ancient stone cellar entrance covered in moss and dry dead vines at midnight, cold mist curling across wet cobblestones, 8k, photorealistic film still, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 02 ---
+Voiceover (Hindi): हवेली के तहखाने की सीढ़ियां नीचे उतरते हुए मार्क को लगा जैसे कोई उसे ऊपर से घूर रहा हो।
+Camera: Dutch angle tracking shot | Mood: Claustrophobic dread | SFX: door_creak
+Expected Filename: scene_02.png
+Copy-Paste Prompt:
+22 साल का एक निडर लेकिन जिज्ञासु लड़का, जो एक पुरानी भूतिया हवेली के रहस्य का पता लगाने अकेले वहाँ जाता है। cautiously descending steep damp stone steps into pitch darkness with halogen flashlight, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 03 ---
+Voiceover (Hindi): दीवारों से टपकते पानी की बूंदे सन्नाटे में टिक-टिक करती किसी उल्टी गिनती जैसी लग रही थीं।
+Camera: Extreme close up | Mood: Tense pacing | SFX: clock_tick
+Expected Filename: scene_03.png
+Copy-Paste Prompt:
+Macro shot of dirty water drops falling from a rusted iron pipe onto a cracked concrete floor, ripple in puddle, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 04 ---
+Voiceover (Hindi): कमरे के कोने में एक आदमकद पुराना शीशा भारी काले मखमली कपड़े से ढका हुआ रखा था।
+Camera: Medium eye-level shot | Mood: Ominous presence | SFX: none
+Expected Filename: scene_04.png
+Copy-Paste Prompt:
+A tall antique Victorian standing mirror draped in heavy rotting black velvet fabric standing in stone corner, 8k, photorealistic, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 05 ---
+Voiceover (Hindi): कपड़े पर लाल रंग से अजीबोगरीब तांत्रिक निशान बने थे, जो शायद चेतावनी के लिए थे।
+Camera: Tight close-up | Mood: Supernatural mystery | SFX: whisper
+Expected Filename: scene_05.png
+Copy-Paste Prompt:
+Close up of faded red occult symbols and ancient warnings painted on the weathered velvet drape, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 06 ---
+Voiceover (Hindi): मार्क ने बिना सोचे कपड़ा खींचा, और एक सदी पुरानी धूल हवा में बिखर गई।
+Camera: Medium dynamic shot | Mood: Forbidden revelation | SFX: sudden_thud
+Expected Filename: scene_06.png
+Copy-Paste Prompt:
+22 साल का एक निडर लेकिन जिज्ञासु लड़का, जो एक पुरानी भूतिया हवेली के रहस्य का पता लगाने अकेले वहाँ जाता है। pulling down the heavy black drape with one hand, dust clouds erupting in flashlight beam, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 07 ---
+Voiceover (Hindi): शीशे का कांच बिल्कुल साफ था... इतना साफ जैसे उसमें कोई धूल छू ही न सकी हो।
+Camera: Centered straight-on shot | Mood: Surreal stillness | SFX: none
+Expected Filename: scene_07.png
+Copy-Paste Prompt:
+Ornate tarnished silver mirror frame with serpentine carvings, pristine crystal-clear glass reflecting darkness, 8k, photorealistic, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 08 ---
+Voiceover (Hindi): लेकिन मार्क का अक्स शीशे में अपनी जगह से एक सेकंड की देरी से हिल रहा था।
+Camera: Over-the-shoulder two-shot | Mood: Creeping uncanny horror | SFX: heartbeat
+Expected Filename: scene_08.png
+Copy-Paste Prompt:
+Side-by-side composition showing 22 साल का एक निडर लेकिन जिज्ञासु लड़का, जो एक पुरानी भूतिया हवेली के रहस्य का पता लगाने अकेले वहाँ जाता है। in foreground standing still, while his reflection in the mirror is slowly turning its head, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 09 ---
+Voiceover (Hindi): उसने अपना दाहिना हाथ उठाया, पर शीशे के साए ने अपना बायां हाथ उसकी तरफ बढ़ा दिया।
+Camera: Medium close up | Mood: Uncanny terror | SFX: suspense_riser
+Expected Filename: scene_09.png
+Copy-Paste Prompt:
+Close up of 22 साल का एक निडर लेकिन जिज्ञासु लड़का, जो एक पुरानी भूतिया हवेली के रहस्य का पता लगाने अकेले वहाँ जाता है।'s trembling gloved hand raised, while mirror reflection presses its palm against the glass from inside, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 10 ---
+Voiceover (Hindi): कांच की सतह पर अंदर से अंगुलियों के निशान उभरने लगे, जैसे कोई कांच तोड़कर बाहर आना चाहता हो।
+Camera: Macro shot | Mood: Impending breach | SFX: heartbeat
+Expected Filename: scene_10.png
+Copy-Paste Prompt:
+Extreme close up of cold glass surface developing frost and internal handprints pushing outward against the glass, 8k, photorealistic, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 11 ---
+Voiceover (Hindi): कमरे का तापमान शून्य से नीचे चला गया, मार्क की सांसें सीने में ही जमने लगीं।
+Camera: Extreme close up on face | Mood: Frozen dread | SFX: heavy_breath
+Expected Filename: scene_11.png
+Copy-Paste Prompt:
+Tight close-up of 22 साल का एक निडर लेकिन जिज्ञासु लड़का, जो एक पुरानी भूतिया हवेली के रहस्य का पता लगाने अकेले वहाँ जाता है।'s terrified pale face, trembling lips, frosted eyelashes, flashlight shaking violently, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 12 ---
+Voiceover (Hindi): अचानक तहखाने का दरवाजा धड़ाम से बंद हुआ और फ्लैशलाइट बुझ गई।
+Camera: Fast dynamic shot | Mood: Sudden darkness | SFX: sudden_thud
+Expected Filename: scene_12.png
+Copy-Paste Prompt:
+Pitch black cellar door slammed shut with heavy iron bolt dropping, complete blackness swallowing the frame, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 13 ---
+Voiceover (Hindi): अंधेरे में सिर्फ शीशा एक धीमी नीली रोशनी से चमक रहा था।
+Camera: Wide centered shot | Mood: Supernatural manifestation | SFX: whisper
+Expected Filename: scene_13.png
+Copy-Paste Prompt:
+In total pitch blackness, the antique mirror glows with an ethereal, cold supernatural blue luminescence, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 14 ---
+Voiceover (Hindi): और उस नीली रोशनी में, शीशे के अंदर का साया मुस्कुराते हुए बाहर निकल आया।
+Camera: Medium shot | Mood: Horror climax | SFX: suspense_riser
+Expected Filename: scene_14.png
+Copy-Paste Prompt:
+Terrifying silhouette stepping forward through the mirror surface like liquid silver, wearing identical charcoal jacket, glowing eyes, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 15 ---
+Voiceover (Hindi): जब मार्क ने आंखें खोलीं, वह शीशे के अंदर कैद था, और बाहर उसका साया दुनिया की तरफ बढ़ रहा था।
+Camera: First-person perspective shot | Mood: Permanent trap twist | SFX: wind_howl
+Expected Filename: scene_15.png
+Copy-Paste Prompt:
+Looking out from inside the mirror at the empty cellar room receding into distance, cracks across the glass barrier, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 16 ---
+Voiceover (Hindi): शीशे पर खून जैसे लाल अक्षरों में लिखा था: 'अब तुम्हारी बारी है।' 
+Camera: Straight-on close shot | Mood: Final horrifying conclusion | SFX: whisper
+Expected Filename: scene_16.png
+Copy-Paste Prompt:
+Cracked antique mirror with dripping red writing across the center, final haunting horror movie shot, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
