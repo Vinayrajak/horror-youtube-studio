@@ -39,7 +39,7 @@ FALLBACK_TTS_VOICE = os.getenv("FALLBACK_TTS_VOICE", "hi-IN-MadhurNeural")
 MAX_FREE_ELEVENLABS_CHARS = 10000
 
 # Gemini Settings
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
 
 # Image Provider Settings ('pollinations' or 'local')
 IMAGE_PROVIDER = os.getenv("IMAGE_PROVIDER", "pollinations")

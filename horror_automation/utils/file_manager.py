@@ -40,8 +40,8 @@ class ProjectManager:
         for d in [self.images_dir, self.audio_dir, self.subtitles_dir, self.output_dir]:
             d.mkdir(parents=True, exist_ok=True)
 
-    def save_script(self, title: str, script_text: str, description: str = "", tags: List[str] = None):
-        """Saves the story script and description."""
+    def save_script(self, title: str, script_text: str, description: str = "", tags: List[str] = None, topic: str = "", character_guidance: str = "", category: str = "", **kwargs):
+        """Saves the story script, description, and generation metadata."""
         content = f"TITLE: {title}\n\nDESCRIPTION:\n{description}\n\nTAGS: {', '.join(tags or [])}\n\n" + "="*50 + "\n\nSCRIPT:\n" + script_text
         self.script_file.write_text(content, encoding="utf-8")
         
@@ -50,9 +50,12 @@ class ProjectManager:
             "title": title,
             "description": description,
             "tags": tags or [],
-            "slug": self.slug
+            "slug": self.slug,
+            "topic": topic or kwargs.get("topic", ""),
+            "character_guidance": character_guidance or kwargs.get("character_guidance", ""),
+            "category": category or kwargs.get("category", "")
         }
-        self.metadata_file.write_text(json.dumps(meta, indent=2), encoding="utf-8")
+        self.metadata_file.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
 
     def load_script(self) -> Dict[str, Any]:
         """Loads script and metadata if available."""

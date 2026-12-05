@@ -62,6 +62,53 @@ class PollinationsProvider(BaseImageProvider):
         create_cinematic_scene_visual(prompt, output_path, s_num, scene_data)
         return True
 
+class GeminiImagenProvider(BaseImageProvider):
+    """
+    Generates high-definition horror visual scenes using Google Imagen 3 (via Gemini API key).
+    Gracefully falls back to Pollinations or cinematic composition if quota is exceeded.
+    """
+    def __init__(self, api_key: Optional[str] = None, model: str = "imagen-3.0-generate-002"):
+        from horror_automation.config import GEMINI_API_KEY
+        self.api_key = api_key or GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
+        self.model = model
+        self.fallback = PollinationsProvider()
+
+    def generate_image(self, prompt: str, output_path: Path, scene_data: Optional[Dict[str, Any]] = None) -> bool:
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        from horror_automation.config import GEMINI_API_KEY
+        key = self.api_key or GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
+        
+        if key and key != "your_gemini_api_key_here":
+            try:
+                from google import genai
+                from google.genai import types
+                client = genai.Client(api_key=key)
+                logger.info(f"Generating Imagen 3 visual for {output_path.name}...")
+                
+                clean_prompt = prompt.replace("\n", " ").strip()
+                enhanced_prompt = (
+                    f"{clean_prompt[:350]}, cinematic horror film still, eerie dark lighting, photorealistic, 8k resolution"
+                )
+                response = client.models.generate_images(
+                    model=self.model,
+                    prompt=enhanced_prompt,
+                    config=types.GenerateImagesConfig(
+                        number_of_images=1,
+                        output_mime_type="image/jpeg",
+                        aspect_ratio="16:9"
+                    )
+                )
+                if response.generated_images and len(response.generated_images) > 0:
+                    img_bytes = response.generated_images[0].image.image_bytes
+                    output_path.write_bytes(img_bytes)
+                    logger.info(f"✓ Google Imagen 3 image saved: {output_path.name}")
+                    return True
+            except Exception as e:
+                logger.warning(f"Google Imagen 3 attempt failed ({e}), falling back to Pollinations...")
+        
+        # Fallback to Pollinations
+        return self.fallback.generate_image(prompt, output_path, scene_data)
+
 class LocalFolderProvider(BaseImageProvider):
     """Validates user-provided images dropped into the images folder."""
     
@@ -71,10 +118,12 @@ class LocalFolderProvider(BaseImageProvider):
             return valid
         return False
 
-def get_image_provider(provider_name: Optional[str] = None) -> BaseImageProvider:
+def get_image_provider(provider_name: Optional[str] = None, api_key: Optional[str] = None) -> BaseImageProvider:
     name = (provider_name or IMAGE_PROVIDER).lower()
-    if name == "local":
+    if "local" in name:
         return LocalFolderProvider()
+    if "gemini" in name or "imagen" in name:
+        return GeminiImagenProvider(api_key=api_key)
     return PollinationsProvider()
 
 class ImageManager:

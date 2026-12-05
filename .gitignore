@@ -1,6 +1,7 @@
 # Environment & Secrets
 .env
 *.env
+.streamlit/
 client_secrets.json
 youtube_token.pickle
 cloudflared.exe

@@ -1,0 +1,299 @@
+=== 🎬 CHARACTER-LOCKED HORROR PROMPTS FOR: horror_story_video_3 ===
+INSTRUCTIONS FOR BING / LEONARDO / MIDJOURNEY:
+1. Generate Image 1 first to establish your Protagonist reference.
+2. For all subsequent scenes, copy the prompt below which includes the Character Reference Lock.
+3. Save/rename each generated image as scene_01.png, scene_02.png... into the images/ folder.
+============================================================
+
+[CHARACTER BIBLE]:
+N/A
+
+============================================================
+
+--- 📍 SCENE 01 ---
+Voiceover (Hindi): कहते हैं हर शहर में एक ऐसी दहलीज होती है, जिसे पार करने की इजाजत इंसान की अक्ल नहीं देती।
+Camera: Low-angle wide establishing shot | Mood: Eerie stillness | SFX: wind_howl
+Expected Filename: scene_01.png
+Copy-Paste Prompt:
+Cinematic wide establishing shot of an abandoned decaying Victorian asylum on Blackwood Ridge at midnight, dead gnarled trees, pale moonlight, thick fog, photorealistic film still, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 02 ---
+Voiceover (Hindi): पिछले तीस सालों से ब्लैकवुड हवेली पूरी तरह खामोश थी, जंग लगे लोहे के फाटकों के पीछे बंद।
+Camera: Medium shot from behind character | Mood: Ominous anticipation | SFX: none
+Expected Filename: scene_02.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. standing outside towering rusted iron gates overgrown with dead thorny vines, looking up cautiously, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 03 ---
+Voiceover (Hindi): लेकिन आज रात मार्क ने शहर का सबसे पुराना कानून तोड़ा, हाथ में सिर्फ एक रिकॉर्डर और फ्लैशलाइट लिए।
+Camera: Tight close-up | Mood: Tense determination | SFX: sudden_thud
+Expected Filename: scene_03.png
+Copy-Paste Prompt:
+Close up of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s hands in fingerless gloves cutting a rusted chain on the gate with bolt cutters, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 04 ---
+Voiceover (Hindi): जैसे ही उसने लोहे का भारी फाटक धकेला, रात के सन्नाटे में एक दिल दहला देने वाली चीख सी गूंज उठी।
+Camera: Full body medium shot | Mood: Creeping dread | SFX: door_creak
+Expected Filename: scene_04.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. stepping through the open rusted gate into overgrown dead courtyard, flashlight beam cutting fog, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 05 ---
+Voiceover (Hindi): हवेली के अंदर की हवा हड्डियों को जमा देने वाली बर्फीली थी, जिसमें सड़ती हुई लकड़ी की बदबू घुली थी।
+Camera: Low-angle ground shot | Mood: Sensory discomfort | SFX: wind_howl
+Expected Filename: scene_05.png
+Copy-Paste Prompt:
+Close up of dead leaves swirling violently across cracked concrete steps in an eerie cold wind, misty atmosphere, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 06 ---
+Voiceover (Hindi): मुख्य दरवाजे के दोनों कपाट हल्के से खुले हुए थे, जैसे किसी अनजान मेहमान का इंतजार कर रहे हों।
+Camera: Straight-on symmetrical shot | Mood: Intimidating suspense | SFX: none
+Expected Filename: scene_06.png
+Copy-Paste Prompt:
+Towering weathered oak double doors of the sanitarium, peeling dark paint, a deep pitch-black slit between them, photorealistic film still, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 07 ---
+Voiceover (Hindi): मार्क ने अंदर कदम रखा, और उसी पल बाहर रात में बोलने वाले कीड़ों की आवाजें एकदम बंद हो गईं।
+Camera: Over-the-shoulder medium shot | Mood: Sudden claustrophobia | SFX: suspense_riser
+Expected Filename: scene_07.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. crossing into the cavernous abandoned foyer, turning his flashlight toward darkness, intense focused expression, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 08 ---
+Voiceover (Hindi): फ्लैशलाइट की पीली रोशनी में धूल के गुबार और दीवारों पर उखड़ा हुआ पुराना वॉलपेपर साफ नजर आया।
+Camera: One-point perspective hallway shot | Mood: Decaying desolation | SFX: none
+Expected Filename: scene_08.png
+Copy-Paste Prompt:
+Long grand hallway with rotting wallpaper hanging in ribbons, water-stained ceiling, mold textures, photorealistic 8k, eerie horror cinema, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 09 ---
+Voiceover (Hindi): दीवार पर टंगे डॉक्टरों के पुराने तैलचित्रों पर हर चेहरे को किसी ने नुकीली चीज से बुरी तरह खुरच दिया था।
+Camera: Extreme close-up | Mood: Unsettling malice | SFX: whisper
+Expected Filename: scene_09.png
+Copy-Paste Prompt:
+Extreme close-up of an oil painting in ornate tarnished frame, doctor's portrait has violent scratches gouged across eyes, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 10 ---
+Voiceover (Hindi): अचानक उसके हाथ में मौजूद डिजिटल ऑडियो रिकॉर्डर की लाल बत्ती तेजी से चमकने लगी।
+Camera: Tight macro shot | Mood: Technical dread | SFX: whisper
+Expected Filename: scene_10.png
+Copy-Paste Prompt:
+Close-up of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s hand holding an illuminated digital voice recorder, screen glitching with red audio spikes, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 11 ---
+Voiceover (Hindi): मार्क ने अपनी सांस रोक ली, उसके मुंह से निकलती भाप अंधेरे में सफेद धुएं की तरह तैर रही थी।
+Camera: Extreme close-up on face | Mood: Paranoid terror | SFX: heavy_breath
+Expected Filename: scene_11.png
+Copy-Paste Prompt:
+Tight close-up of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s pale face, light stubble, wide alert eyes, breath misting in freezing air, photorealistic horror still, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 12 ---
+Voiceover (Hindi): दूसरी मंजिल से एक अजीब सी, धीमी खटखटाहट की आवाज आने लगी।
+Camera: Low-angle looking up stairs | Mood: Rising anticipation | SFX: clock_tick
+Expected Filename: scene_12.png
+Copy-Paste Prompt:
+A grand decaying wooden staircase curving upward into impenetrable shadows, peeling banister, dust, photorealistic film still, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 13 ---
+Voiceover (Hindi): टैप... टैप... टैप... जैसे कोई लंबे नाखूनों से लोहे के पुराने पलंग को ठोक रहा हो।
+Camera: Wide shot down the aisle of beds | Mood: Chilling suspense | SFX: clock_tick
+Expected Filename: scene_13.png
+Copy-Paste Prompt:
+Abandoned patient ward with rusted iron spring beds lined in rows, cobwebs, dark shadows between beds, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 14 ---
+Voiceover (Hindi): दिमाग ने चीखकर भागने को कहा, पर उसके कदम सीढ़ियों की तरफ खुद-ब-खुद बढ़ने लगे।
+Camera: Low-angle tracking shot | Mood: Reluctant obsession | SFX: door_creak
+Expected Filename: scene_14.png
+Copy-Paste Prompt:
+Low angle shot of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s worn leather boots cautiously stepping onto creaking wooden stairs, flashlight pointed ahead, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 15 ---
+Voiceover (Hindi): हर एक सीढ़ी उसके वजन से कराह उठती, जिसकी गूंज पूरे सन्नाटे में गोलियों की तरह गूंजती।
+Camera: Medium tracking shot | Mood: Vulnerable exposure | SFX: door_creak
+Expected Filename: scene_15.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. ascending the shadowy staircase, clutching the banister, dark charcoal jacket, tense posture, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 16 ---
+Voiceover (Hindi): ऊपर गलियारे में पहुंचते ही तापमान इतना गिर गया कि खिड़कियों के शीशों पर बर्फ जमने लगी।
+Camera: Medium corridor shot | Mood: Freezing isolation | SFX: wind_howl
+Expected Filename: scene_16.png
+Copy-Paste Prompt:
+A corridor lined with heavy locked wooden doors, frost creeping across dirty window panes, thick icy breath, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 17 ---
+Voiceover (Hindi): धूल भरी फर्श पर गीले, ताजे नंगे पैरों के निशान बने थे, जो सीधे कमरा नंबर 204 की तरफ जा रहे थे।
+Camera: High-angle ground close-up | Mood: Shocking realization | SFX: heartbeat
+Expected Filename: scene_17.png
+Copy-Paste Prompt:
+Extreme close-up of gritty floorboards showing dark wet barefoot human footprints walking forward into darkness, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 18 ---
+Voiceover (Hindi): कमरा नंबर 204 का भारी लोहे का दरवाजा सामने था, जिसकी जाली अंदर से धीरे से सरक रही थी।
+Camera: Eye-level medium close-up | Mood: Terrifying anticipation | SFX: door_creak
+Expected Filename: scene_18.png
+Copy-Paste Prompt:
+Heavy metal reinforced door numbered '204', the small eye-level rectangular viewing slit slowly sliding open from inside, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 19 ---
+Voiceover (Hindi): मार्क का दिल पसलियों को तोड़कर बाहर आने को बेताब था, सांसें गले में अटक चुकी थीं।
+Camera: Tight profile close-up | Mood: Intense panic | SFX: heartbeat
+Expected Filename: scene_19.png
+Copy-Paste Prompt:
+Close up of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s throat swallowing, flashlight trembling slightly in his grip, pale face, dark jacket, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 20 ---
+Voiceover (Hindi): कंपकंपाते हाथों से उसने हैंडल घुमाया, और दरवाजा एक चीखती हुई आवाज के साथ अंदर खुल गया।
+Camera: Medium shot | Mood: Moment of no return | SFX: door_creak
+Expected Filename: scene_20.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. with hand on the tarnished brass handle of door 204, pushing it open into darkness, charcoal jacket, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 21 ---
+Voiceover (Hindi): कमरा पूरी तरह खाली था—सिवाय बीचों-बीच रखी एक अकेली पुरानी लकड़ी की कुर्सी के।
+Camera: Wide centered one-point perspective | Mood: Surreal dread | SFX: none
+Expected Filename: scene_21.png
+Copy-Paste Prompt:
+An empty square padded cell with peeling walls, a solitary antique wooden chair sitting directly in the middle under dangling bulb, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 22 ---
+Voiceover (Hindi): उस कुर्सी पर 1940 के दशक का एक पुराना रोटरी टेलीफोन रखा था, जिसका तार कटा हुआ जमीन पर पड़ा था।
+Camera: Medium close-up | Mood: Bizarre mystery | SFX: none
+Expected Filename: scene_22.png
+Copy-Paste Prompt:
+Close up of a dusty black 1940s rotary telephone resting on the wooden chair, cut frayed cord trailing onto floor, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 23 ---
+Voiceover (Hindi): और ठीक 3 बजकर 15 मिनट पर, बिना बिजली के, वह कटा हुआ फोन पागलों की तरह बजने लगा।
+Camera: Extreme macro shot | Mood: Violent shock | SFX: phone_ringing
+Expected Filename: scene_23.png
+Copy-Paste Prompt:
+Extreme close-up of vintage telephone vibrating furiously on the chair, bells clattering, dust particles vibrating into air, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 24 ---
+Voiceover (Hindi): उस तीखी घंटी ने सन्नाटे के चीथड़े उड़ा दिए, मार्क के बदन का सारा खून मानों बर्फ बन गया।
+Camera: Low-angle medium shot | Mood: Overwhelming shock | SFX: heartbeat
+Expected Filename: scene_24.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. stumbling back against the wall in shock, flashlight beam shaking erratically across ceiling, wide horrified eyes, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 25 ---
+Voiceover (Hindi): घंटी की आवाज के बीच एक फुसफुसाहट उभरी: 'मार्क... फोन उठाओ, यह तुम्हारे लिए है।' 
+Camera: Dutch tilt medium shot | Mood: Supernatural presence | SFX: whisper
+Expected Filename: scene_25.png
+Copy-Paste Prompt:
+Dark shadowy human silhouette standing in the corner of the cell just beyond the reach of flashlight, photorealistic horror still, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 26 ---
+Voiceover (Hindi): किसी अनदेखी शक्ति के वश में होकर, उसके कांपते हाथ रिसीवर की तरफ बढ़ने लगे।
+Camera: Tight macro shot | Mood: Hypnotic horror | SFX: suspense_riser
+Expected Filename: scene_26.png
+Copy-Paste Prompt:
+Close up of Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene.'s trembling hand slowly reaching out toward the ringing black receiver, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 27 ---
+Voiceover (Hindi): उसने रिसीवर कान से लगाया। दूसरी तरफ से सिसकियों और भारी सांसों की खौफनाक आवाज आई।
+Camera: Extreme close-up on face and ear | Mood: Chilling realization | SFX: heavy_breath
+Expected Filename: scene_27.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. holding the black telephone receiver against his ear, listening intently, eyes filled with terror, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 28 ---
+Voiceover (Hindi): 'हमने तुम्हें तीस साल पहले नींव के नीचे दफन कर दिया था... तुम वापस क्यों आए?' आवाज फुसफुसाई।
+Camera: Extreme macro close-up | Mood: Unbearable revelation | SFX: whisper
+Expected Filename: scene_28.png
+Copy-Paste Prompt:
+Macro shot of receiver speaker holes emitting faint green spectral wisps of mist in darkness, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 29 ---
+Voiceover (Hindi): तभी पीछे का भारी लोहे का दरवाजा एक धमाके के साथ बंद हो गया, और कुंडी अपने आप चढ़ गई।
+Camera: Fast dynamic shot | Mood: Total trap | SFX: metal_slam
+Expected Filename: scene_29.png
+Copy-Paste Prompt:
+The heavy green cell door slamming shut violently, iron deadbolt sliding into place automatically, dust puffing from frame, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 30 ---
+Voiceover (Hindi): मार्क घबराकर दरवाजे पर लगे पुराने शीशे की तरफ मुड़ा, अपनी फ्लैशलाइट सामने करते हुए।
+Camera: Medium tracking shot | Mood: Desperate panic | SFX: heartbeat
+Expected Filename: scene_30.png
+Copy-Paste Prompt:
+Arjun: 27-year-old Indian male paranormal investigator, medium build, wheatish skin, short messy black hair, light stubble, sharp expressive eyes. Wearing the exact same dark olive-green hooded jacket, black T-shirt, dark cargo pants and black boots throughout the entire story. Carries one black DSLR camera, a small flashlight and a black backpack.   CHARACTER LOCK: Maintain exactly the same face, age, hairstyle, facial features, body proportions, outfit and accessories in all 30–38 scenes. No character redesign, no clothing changes, no random additional protagonists.  ENVIRONMENT LOCK: The entire story takes place inside the same abandoned 20-year-old government hospital in a remote Indian hill station. Maintain consistent architecture, dusty corridors, broken windows, peeling pale-green walls, old hospital beds, flickering tube lights and realistic Indian hospital details.  HORROR STYLE: Ultra-realistic cinematic Indian paranormal horror, dark atmospheric lighting, realistic shadows, creepy environmental details, slow suspense buildup, sudden terrifying reveals and unexpected twists. The supernatural entity must maintain the same appearance whenever it reappears.  TIMING LOCK: EXACTLY 5 MINUTES TOTAL RUNTIME (00:00–05:00). Generate 30–38 scenes with carefully controlled individual scene durations. Every scene must have a defined start and end timestamp. No scene may extend beyond 05:00. No extra intro, outro, credits or bonus scenes. The final shocking reveal must happen within the last 15 seconds. Maintain chronological continuity between every scene. spinning around in terror, flashlight aimed directly at an antique mirror hanging on the locked door, photorealistic, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 31 ---
+Voiceover (Hindi): शीशे में मार्क का अक्स नहीं था... वहां सिर्फ उसका खाली चारकोल जैकेट हवा में तैर रहा था।
+Camera: Straight-on mirror shot | Mood: Existential terror | SFX: violin_screech
+Expected Filename: scene_31.png
+Copy-Paste Prompt:
+Cracked mirror reflecting the charcoal canvas jacket hanging empty in mid-air with no head, no face, and no body inside, horrifying twist, photorealistic 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------
+
+--- 📍 SCENE 32 ---
+Voiceover (Hindi): और जैसे ही फ्लैशलाइट बुझी, फोन से आखिरी फुसफुसाहट आई: 'अपने असली घर में स्वागत है।' 
+Camera: Centered wide shot into the dark | Mood: Final lingering chill | SFX: whisper
+Expected Filename: scene_32.png
+Copy-Paste Prompt:
+Pitch black room with only two faint glowing spectral eyes lingering in the dark before fading into blackness, photorealistic horror finale, 8k, 16:9, [Character Reference Lock: Keep exact same face, jawline, messy dark hair, and charcoal canvas jacket as Reference Character Image 1], photorealistic horror film still, 8k resolution, cinematic lighting, 16:9
+
+--------------------------------------------------

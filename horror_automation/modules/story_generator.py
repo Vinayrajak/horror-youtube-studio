@@ -27,7 +27,7 @@ HORROR_CATEGORIES = [
 
 STORY_SYSTEM_PROMPT = """
 You are a master horror story creator and producer for viral Hindi YouTube horror channels (like Real Horror Stories, Khooni Monday, Fear Files).
-Your objective is to produce a full 4 to 5 minute suspenseful, spine-chilling YouTube horror video (~550 to 750 words).
+Your objective is to produce a full 4.5 to 5.0 minute suspenseful, spine-chilling YouTube horror video (~620 to 750 Hindi words).
 
 CRITICAL DIRECTIVES:
 1. YouTube Title & Description Language (English & Hinglish):
@@ -38,10 +38,10 @@ CRITICAL DIRECTIVES:
    - Full script & Narration text: MUST BE IN NATURAL, DRAMATIC HINDI (using Devanagari script for accurate Hindi TTS pronunciation). It should sound like a master Hindi horror narrator speaking with deep suspense, natural pauses, and terrifying chills.
    - Image Prompts: MUST BE IN ENGLISH (detailed 8k photorealistic cinematic horror film stills) so that image generation models can parse them accurately.
 
-3. Structure & Length:
-   - Total narration: 550 to 750 words (4 to 5 minutes duration).
-   - Divide the story into 30 to 38 sequential visual scenes.
-   - Each scene's narration text must be 1 to 2 punchy Hindi sentences (~14-22 Hindi words, ~6 to 9 seconds of speech).
+3. STRICT DURATION REQUIREMENT (4 TO 5 MINUTES TOTAL SPOKEN VOICEOVER):
+   - Total narration word count: STRICTLY 620 to 750 words. Do NOT generate less than 600 words.
+   - Total visual scenes: STRICTLY 32 to 38 sequential visual scenes. Do NOT generate fewer than 32 scenes.
+   - Each scene's narration text must be 18 to 25 Hindi words (~7.5 to 9.5 seconds of spoken speech).
    - Start directly with an eerie hook in Scene 1, build creeping dread, and end with a terrifying final twist in the last 3 scenes.
 
 4. Character Consistency (Character Bible):
@@ -58,7 +58,7 @@ def generate_horror_project(
     custom_character: Optional[str] = None,
     api_key: Optional[str] = None
 ) -> StoryProjectData:
-    """Generates a complete 4-5 minute horror story in Hindi with 30-38 visual scenes."""
+    """Generates a complete 4.5-5 minute horror story in Hindi with 32-38 visual scenes."""
     key = api_key or GEMINI_API_KEY or os.getenv("GEMINI_API_KEY")
     if not key or key == "your_gemini_api_key_here":
         logger.info("No Gemini API key provided. Using dynamic high-quality Hindi horror generator.")
@@ -72,21 +72,26 @@ Topic: {topic}
 Category: {category}
 {f'Protagonist Guidance: {custom_character}' if custom_character else ''}
 
-Rules:
-- Full narration script and scene narration texts MUST BE IN DRAMATIC HINDI (Devanagari script).
-- Word count of full script: 550 to 750 words (4 to 5 minutes spoken length).
-- Divide into 30 to 38 chronological scenes.
+STRICT DURATION RULES (MANDATORY 4.5 TO 5 MINUTES):
+- You MUST generate exactly 32 to 38 scenes (Never fewer than 32 scenes!).
+- Total spoken narration MUST be 620 to 750 Hindi words in Devanagari script.
+- Each scene must have 18 to 25 Hindi words (approx 8 seconds of speech per scene).
+- 32 scenes * 8 seconds = 256 seconds (~4.5 to 5.0 minutes of continuous voiceover).
 - Visual image prompts MUST BE IN ENGLISH (8k photorealistic, cinematic horror).
 - Maintain 100% character visual consistency across all prompts.
 - Include appropriate horror sfx_cue for each scene.
 """
 
-    max_retries = 3
-    for attempt in range(max_retries):
+    models_to_try = [GEMINI_MODEL, "gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"]
+    seen_models = set()
+    model_list = [m for m in models_to_try if m and not (m in seen_models or seen_models.add(m))]
+
+    last_error = None
+    for model_name in model_list:
         try:
-            logger.info(f"Calling Gemini API ({GEMINI_MODEL}) for 4-5 min Hindi story (Attempt {attempt + 1})...")
+            logger.info(f"Calling Gemini API ({model_name}) for 4-5 min Hindi story...")
             response = client.models.generate_content(
-                model=GEMINI_MODEL,
+                model=model_name,
                 contents=user_prompt,
                 config=types.GenerateContentConfig(
                     system_instruction=STORY_SYSTEM_PROMPT,
@@ -95,18 +100,15 @@ Rules:
                     temperature=0.8,
                 )
             )
-            
             project_data = StoryProjectData.model_validate_json(response.text)
-            logger.info(f"Successfully generated Hindi story '{project_data.title}' with {len(project_data.scenes)} scenes.")
+            logger.info(f"Successfully generated Hindi story '{project_data.title}' with {len(project_data.scenes)} scenes using {model_name}.")
             return project_data
-
         except Exception as e:
-            logger.error(f"Gemini API attempt {attempt + 1} failed: {e}")
-            if attempt < max_retries - 1:
-                time.sleep(2 ** attempt)
-            else:
-                logger.warning("Falling back to dynamic Hindi horror generator.")
-                return generate_dynamic_hindi_story(topic, category, custom_character)
+            last_error = e
+            logger.error(f"Gemini API with model '{model_name}' failed: {e}")
+
+    logger.warning(f"All Gemini models failed ({last_error}). Falling back to dynamic Hindi horror generator.")
+    return generate_dynamic_hindi_story(topic, category, custom_character)
 
 def regenerate_single_scene(
     scene: Scene,
@@ -355,9 +357,73 @@ def generate_dynamic_hindi_story(topic: str, category: str, custom_character: Op
                  "Looking out from inside the mirror at the empty cellar room receding into distance, cracks across the glass barrier, photorealistic 8k, 16:9",
                  "N/A", "Viewpoint from inside the glass looking out", "Cold distorted reflection", "First-person perspective shot", "Permanent trap twist", "wind_howl"),
 
-                (16, "शीशे पर खून जैसे लाल अक्षरों में लिखा था: 'अब तुम्हारी बारी है।' ",
-                 "Cracked antique mirror with dripping red writing across the center, final haunting horror movie shot, photorealistic 8k, 16:9",
-                 "N/A", "Cracked ornate mirror in dark abandoned room", "Dim moonlight lingering", "Straight-on close shot", "Final horrifying conclusion", "whisper")
+                (16, "शीशे पर खून जैसे लाल अक्षरों में चमकते हुए लिखा था: 'अब तुम्हारी बारी है मार्क।' ",
+                 "Cracked antique mirror with dripping red writing across the center, photorealistic 8k, 16:9",
+                 "N/A", "Cracked ornate mirror in dark cellar", "Dim moonlight lingering", "Straight-on close shot", "Unspeakable shock", "whisper"),
+
+                (17, "शीशे के उस पार की दुनिया में हर रंग उल्टा था—आसमान राख की तरह काला और जमीन ठंडे पत्थरों से भरी हुई थी।",
+                 "Surreal inverted dimension viewed from behind mirror glass, distorted monochrome architecture, dark curling fog, 8k, photorealistic, 16:9",
+                 "N/A", "Alternate shadow realm behind glass", "Cold grey diffused ambient light", "Wide surreal shot", "Alien desolation", "wind_howl"),
+
+                (18, "मार्क ने अपनी पूरी ताकत से चिल्लाने की कोशिश की, लेकिन उसके सूखे गले से सिर्फ एक खोखली फुसफुसाहट निकली।",
+                 f"Close up of {char_desc} inside the glass screaming in soundless agony, throat veins bulging, fog on glass, photorealistic 8k, 16:9",
+                 char_desc, "Behind frosted glass boundary", "Weak backlit blue glow", "Extreme close up", "Helpless horror", "heavy_breath"),
+
+                (19, "उसे खौफनाक एहसास हुआ कि इस आईने में पिछले दो सौ सालों से दर्जनों बेकसूर रूहें हमेशा के लिए दफन थीं।",
+                 "Wide shot inside mirror dimension revealing dozens of shadowy trapped human silhouettes frozen in stone walls, photorealistic 8k, 16:9",
+                 "N/A", "Catacomb-like shadow realm with trapped silhouettes", "Pale sickly greenish glow", "Long tracking shot", "Ancient curse dread", "whisper"),
+
+                (20, "तहखाने के बाहर, उसका हमशक्ल साया मार्क की डायरी, मोबाइल और कार की चाबियां उठाकर शांत कदमों से ऊपर बढ़ रहा था।",
+                 f"The evil doppelganger wearing identical charcoal jacket picking up leather journal and keys, smirking in shadows, 8k, photorealistic, 16:9",
+                 char_desc, "Cellar doorway looking toward stairs", "Single shaft of sodium streetlamp light", "Low-angle medium shot", "Sinister triumph", "footsteps"),
+
+                (21, "उस साए की गहरी आंखों में कोई इंसानियत या दर्द नहीं था, सिर्फ एक सदियों पुरानी अतृप्त काली भूख थी।",
+                 f"Extreme close-up of doppelganger's face, cold pitch-black irises reflecting nothing, chilling calm expression, photorealistic 8k, 16:9",
+                 char_desc, "Cellar stairs ascending into darkness", "Harsh edge rim lighting", "Extreme close up on eyes", "Soulless malevolence", "heartbeat"),
+
+                (22, "शीशे के अंदर मार्क ने अपनी मुट्ठियों से उस मजबूत कांच की अदृश्य दीवार पर पागलों की तरह ताबड़तोड़ वार करने शुरू किए।",
+                 f"{char_desc} frantically pounding both fists against the cold glass boundary from inside, fine spiderweb cracks appearing, photorealistic 8k, 16:9",
+                 char_desc, "Inside mirror looking out at empty room", "Flickering emergency flashlight reflection", "Medium dynamic action shot", "Desperate resistance", "sudden_thud"),
+
+                (23, "हर वार के साथ शीशे में बारीक दरारें फूटने लगीं, लेकिन उसके हाथ से बहता गहरा लाल खून कांच पर ही जमने लगा।",
+                 "Macro shot of bloody fist marks pressing on cracked crystal glass, thick dark blood freezing into black frost, 8k, photorealistic, 16:9",
+                 "N/A", "Cracked glass surface with frozen blood", "Low cold side-lighting", "Extreme macro detail", "Dying hope", "heartbeat"),
+
+                (24, "आईने की अंधेरी गहराइयों से अचानक कई काले हाथ उभरकर मार्क के कांपते पैरों को धीरे-धीरे जकड़ने लगे।",
+                 f"Shadowy spectral hands emerging from floor of mirror realm wrapping around {char_desc}'s canvas boots, photorealistic 8k, 16:9",
+                 char_desc, "Floor of mirror dimension", "Eerie bioluminescent ground mist", "Low angle shot on boots", "Supernatural dragging", "whisper"),
+
+                (25, "हजारों सिसकियों भरी आवाजें गूंज उठीं—'तुम अब कभी वापस नहीं जा सकते, तुम हमेशा के लिए हमारे साथी बन चुके हो।'",
+                 "Swirling vortex of weeping ghostly faces circling around Mark in the dark void behind the mirror, photorealistic 8k, 16:9",
+                 char_desc, "Dark void filled with translucent spirits", "Whirling ethereal pale blue vortex", "Medium rotating shot", "Overwhelming nightmare", "wind_howl"),
+
+                (26, "मार्क की नजर अपनी कलाई घड़ी पर पड़ी, जिसकी सुइयां कांच के अंदर उल्टी दिशा में बेतहाशा तेजी से भाग रही थीं।",
+                 "Close up of wrist watch dial ticking backward at supernatural speed, glass face fogging with ice crystals, 8k, photorealistic, 16:9",
+                 "N/A", "Watch face, cracked leather strap", "Glint of cold moonlight on bezel", "Tight macro shot", "Temporal unraveling", "clock_tick"),
+
+                (27, "रात के ठीक 3:15 बजे, तहखाने का भारी लोहे का दरवाजा फिर से खुला और बाहर से कदमों की धीमी आहट आई।",
+                 "Antique cellar doorway slowly creaking open from outside at 3:15 AM, long silhouette cast across stone steps, photorealistic 8k, 16:9",
+                 "N/A", "Cellar stairway looking from below", "Pale eerie mist pouring down steps", "Low angle view", "Inevitable doom", "door_creak"),
+
+                (28, "उस साए के चेहरे पर एक डरावनी, पथरीली मुस्कान थी, और उसने अपने हाथ में एक नया भारी काला मखमली पर्दा पकड़ा हुआ था।",
+                 f"Doppelganger in charcoal jacket standing before mirror holding heavy black velvet shroud, menacing triumphant smile, photorealistic 8k, 16:9",
+                 char_desc, "Before the standing mirror in damp cellar", "Faint lantern light casting grotesque shadow", "Over-the-shoulder shot", "Final judgment", "suspense_riser"),
+
+                (29, "'अलविदा मार्क', उस साए ने बर्फ जैसी ठंडी आवाज में कहा और भारी काले पर्दे को झटके से शीशे के ऊपर गिरा दिया।",
+                 "Black velvet drape cascading downward like a dark waterfall completely blacking out the mirror surface, photorealistic 8k, 16:9",
+                 "N/A", "Velvet fabric falling in slow motion", "Final glint of light extinguished", "Fast descending shot", "Absolute darkness falls", "sudden_thud"),
+
+                (30, "शीशे के अंदर मार्क की आखिरी चीखें उस अनंत, घने अंधकार में घुटकर हमेशा-हमेशा के लिए खामोश हो गईं।",
+                 "Total pitch black screen with faint sound waves dissipating, final fading red heartbeat monitor visual motif, 8k, 16:9",
+                 "N/A", "Impenetrable black void", "Zero ambient illumination", "Static void shot", "Eternal suffocation", "heartbeat"),
+
+                (31, "आज भी उस वीरान हवेली के तहखाने में जो कोई उस शीशे के पास जाता है, उसे बंद पर्दे के पीछे से किसी के बिलखने की आवाज सुनाई देती है।",
+                 "Atmospheric wide shot of the shrouded mirror standing untouched in spiderweb-draped abandoned cellar years later, photorealistic 8k, 16:9",
+                 "N/A", "Abandoned dusty cellar years later", "Cold grey dusty light filtering through ceiling cracks", "Slow push-in shot", "Haunting legacy", "wind_howl"),
+
+                (32, "और उस काले पर्दे के कोने पर एक नई चेतावनी खून से उभर चुकी थी: 'कभी भी रात 3:15 बजे इस आईने को मत देखना।' ",
+                 "Final chilling close up of the black velvet drape with fresh crimson text glowing faintly in darkness, cinematic end card, photorealistic 8k, 16:9",
+                 "N/A", "Velvet texture with glowing blood-red script", "Low creeping red backlight", "Tight centered dramatic shot", "Spine-chilling finale", "whisper")
             ]
         }
     ]
