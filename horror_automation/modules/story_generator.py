@@ -82,7 +82,7 @@ STRICT DURATION RULES (MANDATORY 4.5 TO 5 MINUTES):
 - Include appropriate horror sfx_cue for each scene.
 """
 
-    models_to_try = [GEMINI_MODEL, "gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-pro"]
+    models_to_try = [GEMINI_MODEL, "gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.6-flash"]
     seen_models = set()
     model_list = [m for m in models_to_try if m and not (m in seen_models or seen_models.add(m))]
 
@@ -134,20 +134,21 @@ User Instruction for Adjustment:
 
 Update this scene. Keep narration in dramatic Hindi, and visual prompt in English cinematic style.
 """
-    try:
-        response = client.models.generate_content(
-            model=GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                response_schema=Scene,
-                temperature=0.7,
+    for m_name in [GEMINI_MODEL, "gemini-3.8-flash", "gemini-3.5-flash"]:
+        try:
+            response = client.models.generate_content(
+                model=m_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=Scene,
+                    temperature=0.7,
+                )
             )
-        )
-        return Scene.model_validate_json(response.text)
-    except Exception as e:
-        logger.error(f"Failed to regenerate scene: {e}")
-        return scene
+            return Scene.model_validate_json(response.text)
+        except Exception as e:
+            logger.error(f"Failed to regenerate scene with {m_name}: {e}")
+    return scene
 
 def generate_dynamic_hindi_story(topic: str, category: str, custom_character: Optional[str] = None) -> StoryProjectData:
     """

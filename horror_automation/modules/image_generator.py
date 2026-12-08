@@ -8,6 +8,8 @@ Supports:
 4. Prompt exporter for external generators (Bing Image Creator, Midjourney, Leonardo, etc.)
 """
 
+import os
+import re
 import time
 import math
 import random
@@ -39,11 +41,13 @@ class PollinationsProvider(BaseImageProvider):
 
     def generate_image(self, prompt: str, output_path: Path, scene_data: Optional[Dict[str, Any]] = None) -> bool:
         output_path.parent.mkdir(parents=True, exist_ok=True)
+        match = re.search(r"(\d+)", output_path.stem)
+        s_num = int(match.group(1)) if match else 1
         
         # Clean prompt for web generation
         sanitized_prompt = prompt.replace("\n", " ").strip()[:200]
         encoded = urllib.parse.quote(sanitized_prompt)
-        url = f"{self.base_url}{encoded}"
+        url = f"{self.base_url}{encoded}?width=1280&height=720&nologo=true&seed={s_num}"
         
         headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
         try:
@@ -58,53 +62,63 @@ class PollinationsProvider(BaseImageProvider):
             logger.warning(f"Pollinations fetch failed for {output_path.name}: {e}")
             
         # If API is blocked by rate limiting / 402, compose a rich cinematic visual scene still
-        s_num = int(output_path.stem.replace("scene_", "") if "scene_" in output_path.stem else 1)
         create_cinematic_scene_visual(prompt, output_path, s_num, scene_data)
         return True
 
 class GeminiImagenProvider(BaseImageProvider):
     """
-    Generates high-definition horror visual scenes using Google Imagen 3 (via Gemini API key).
+    Generates high-definition horror visual scenes using Gemini native image generation
+    (Nano Banana / Gemini Flash Image via Gemini Developer API).
     Gracefully falls back to Pollinations or cinematic composition if quota is exceeded.
     """
-    def __init__(self, api_key: Optional[str] = None, model: str = "imagen-3.0-generate-002"):
+    def __init__(self, api_key: Optional[str] = None, model: str = "gemini-nano-banana-2.1"):
         from horror_automation.config import GEMINI_API_KEY
         self.api_key = api_key or GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
         self.model = model
         self.fallback = PollinationsProvider()
+        self._quota_blocked = False
 
     def generate_image(self, prompt: str, output_path: Path, scene_data: Optional[Dict[str, Any]] = None) -> bool:
         output_path.parent.mkdir(parents=True, exist_ok=True)
         from horror_automation.config import GEMINI_API_KEY
         key = self.api_key or GEMINI_API_KEY or os.getenv("GEMINI_API_KEY", "")
         
-        if key and key != "your_gemini_api_key_here":
+        if key and key != "your_gemini_api_key_here" and not self._quota_blocked:
             try:
                 from google import genai
                 from google.genai import types
                 client = genai.Client(api_key=key)
-                logger.info(f"Generating Imagen 3 visual for {output_path.name}...")
                 
                 clean_prompt = prompt.replace("\n", " ").strip()
                 enhanced_prompt = (
                     f"{clean_prompt[:350]}, cinematic horror film still, eerie dark lighting, photorealistic, 8k resolution"
                 )
-                response = client.models.generate_images(
-                    model=self.model,
-                    prompt=enhanced_prompt,
-                    config=types.GenerateImagesConfig(
-                        number_of_images=1,
-                        output_mime_type="image/jpeg",
-                        aspect_ratio="16:9"
-                    )
-                )
-                if response.generated_images and len(response.generated_images) > 0:
-                    img_bytes = response.generated_images[0].image.image_bytes
-                    output_path.write_bytes(img_bytes)
-                    logger.info(f"✓ Google Imagen 3 image saved: {output_path.name}")
-                    return True
+                for img_model in [self.model, "gemini-3.1-flash-lite-image", "gemini-3.1-flash-image", "gemini-2.5-flash-image"]:
+                    try:
+                        logger.info(f"Generating Gemini image ({img_model}) for {output_path.name}...")
+                        response = client.models.generate_content(
+                            model=img_model,
+                            contents=enhanced_prompt,
+                            config=types.GenerateContentConfig(
+                                response_modalities=["IMAGE"],
+                                image_config=types.ImageConfig(aspect_ratio="16:9"),
+                            ),
+                        )
+                        for part in getattr(response, "parts", []) or []:
+                            if getattr(part, "inline_data", None):
+                                img_obj = part.as_image()
+                                img_obj.save(str(output_path))
+                                logger.info(f"✓ Gemini AI image saved: {output_path.name}")
+                                return True
+                    except Exception as me:
+                        err_str = str(me)
+                        if "RESOURCE_EXHAUSTED" in err_str or "429" in err_str or "limit: 0" in err_str:
+                            logger.warning(f"Gemini image quota unavailable on current tier ({img_model}), switching remaining scenes to fallback.")
+                            self._quota_blocked = True
+                            break
+                        logger.warning(f"Gemini image model '{img_model}' failed: {me}")
             except Exception as e:
-                logger.warning(f"Google Imagen 3 attempt failed ({e}), falling back to Pollinations...")
+                logger.warning(f"Gemini image attempt failed ({e}), falling back to Pollinations...")
         
         # Fallback to Pollinations
         return self.fallback.generate_image(prompt, output_path, scene_data)

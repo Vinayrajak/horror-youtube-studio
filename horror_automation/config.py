@@ -39,7 +39,7 @@ FALLBACK_TTS_VOICE = os.getenv("FALLBACK_TTS_VOICE", "hi-IN-MadhurNeural")
 MAX_FREE_ELEVENLABS_CHARS = 10000
 
 # Gemini Settings
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.0-flash")
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 # Image Provider Settings ('pollinations' or 'local')
 IMAGE_PROVIDER = os.getenv("IMAGE_PROVIDER", "pollinations")
@@ -48,7 +48,7 @@ POLLINATIONS_MODEL = os.getenv("POLLINATIONS_MODEL", "turbo")
 # Video Settings
 VIDEO_WIDTH = 1920
 VIDEO_HEIGHT = 1080
-VIDEO_FPS = 30
+VIDEO_FPS = 24
 VIDEO_CODEC = "libx264"
 AUDIO_CODEC = "aac"
 AUDIO_BITRATE = "192k"

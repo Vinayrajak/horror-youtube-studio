@@ -38,6 +38,7 @@ class ElevenLabsVoiceProvider(BaseVoiceProvider):
         self.api_key = api_key or ELEVENLABS_API_KEY
         self.voice_id = voice_id or ELEVENLABS_VOICE_ID or "JBFqnCBsd6RMkjVDRZzb"
         self.client = None
+        self._quota_exhausted = False
         if self.api_key and self.api_key != "your_elevenlabs_api_key_here":
             try:
                 self.client = ElevenLabs(api_key=self.api_key)
@@ -79,8 +80,9 @@ class ElevenLabsVoiceProvider(BaseVoiceProvider):
             }
 
     def synthesize_scene(self, text: str, output_path: Path) -> bool:
-        if not self.client:
-            logger.warning("ElevenLabs client not available, using EdgeTTS fallback.")
+        if not self.client or self._quota_exhausted:
+            if not self._quota_exhausted:
+                logger.warning("ElevenLabs client not available, using EdgeTTS fallback.")
             return EdgeTTSVoiceProvider().synthesize_scene(text, output_path)
 
         output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -104,7 +106,12 @@ class ElevenLabsVoiceProvider(BaseVoiceProvider):
                 logger.warning(f"ElevenLabs generated empty audio, falling back to EdgeTTS...")
                 return EdgeTTSVoiceProvider().synthesize_scene(text, output_path)
         except Exception as e:
-            logger.warning(f"ElevenLabs synthesis error ({e}), seamlessly falling back to EdgeTTS Hindi...")
+            err_txt = str(e)
+            if "quota_exceeded" in err_txt or "401" in err_txt:
+                logger.warning("ElevenLabs quota exhausted; switching all remaining scenes to EdgeTTS Hindi.")
+                self._quota_exhausted = True
+            else:
+                logger.warning(f"ElevenLabs synthesis error ({e}), seamlessly falling back to EdgeTTS Hindi...")
             return EdgeTTSVoiceProvider().synthesize_scene(text, output_path)
 
 class EdgeTTSVoiceProvider(BaseVoiceProvider):

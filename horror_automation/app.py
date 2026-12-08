@@ -573,7 +573,7 @@ def _check_has_images():
 
 has_audio = _check_has_audio()
 has_images = _check_has_images()
-has_video = final_mp4.exists()
+has_video = final_mp4.exists() and final_mp4.stat().st_size > 10000 and get_media_duration(final_mp4) > 0.5
 has_youtube = YouTubeUploader().is_configured()
 
 # ----------------- TOP SAAS BRAND HEADER -----------------
@@ -846,14 +846,20 @@ with tab_studio:
                 # 1. Voice Narration (Hindi)
                 status_text.markdown("### 🎙 Step 1/5: Synthesizing Hindi Voiceover Narration...")
                 vm = VoiceManager(pm, voice_provider=voice_prov)
-                v_res = vm.batch_generate_narration(existing_scenes, overwrite=False)
+                def vo_prog_cb(cur, total, msg):
+                    status_text.markdown(f"### 🎙 Step 1/5: {msg}")
+                    main_progress.progress(min(0.20, (cur / max(1, total)) * 0.20))
+                v_res = vm.batch_generate_narration(existing_scenes, overwrite=False, progress_callback=vo_prog_cb)
                 main_progress.progress(0.20)
                 st.write(f"✓ Hindi voice synthesized: {v_res['success']} scenes ({v_res['total_duration']:.1f}s total spoken length)")
 
                 # 2. Images Generation
                 status_text.markdown(f"### 🎨 Step 2/5: Generating/Verifying {len(existing_scenes)} Cinematic Horror Images...")
                 img_mgr = ImageManager(pm, provider=img_prov)
-                img_res = img_mgr.batch_generate_images(existing_scenes)
+                def img_prog_cb(cur, total, msg):
+                    status_text.markdown(f"### 🎨 Step 2/5: {msg}")
+                    main_progress.progress(min(0.50, 0.20 + (cur / max(1, total)) * 0.30))
+                img_res = img_mgr.batch_generate_images(existing_scenes, progress_callback=img_prog_cb)
                 main_progress.progress(0.50)
                 st.write(f"✓ Images ready: {img_res['success']} generated, {img_res['skipped']} cached.")
 
@@ -915,7 +921,7 @@ with tab_studio:
                 st.error(f"Production pipeline error: {e}")
 
         # Show Output Video if exists
-        if final_mp4.exists():
+        if has_video:
             st.divider()
             st.subheader("📺 Final Rendered 1080p Horror Video (Ready for YouTube)")
             
@@ -1437,7 +1443,7 @@ with tab_youtube:
         thumb_path = pm.get_scene_image_path(1)
         if thumb_path and thumb_path.exists():
             st.image(str(thumb_path), use_container_width=True)
-        elif final_mp4.exists():
+        elif has_video:
             st.video(str(final_mp4))
         
         st.markdown(f"""
@@ -1448,7 +1454,7 @@ with tab_youtube:
         </div>
         """, unsafe_allow_html=True)
 
-        if final_mp4.exists():
+        if has_video:
             st.success("✓ Final 1080p MP4 Ready for Upload!")
         else:
             st.warning("Render video in Tab 1 first.")
@@ -1602,9 +1608,11 @@ with tab_vault:
             p_video = p_inst.output_dir / f"{p_name}_final.mp4"
             p_thumb = p_inst.get_scene_image_path(1)
             
-            p_has_video = p_video.exists()
+            p_has_video = p_video.exists() and p_video.stat().st_size > 10000
             p_vid_size_mb = p_video.stat().st_size / (1024 * 1024) if p_has_video else 0
             p_vid_dur = get_media_duration(p_video) if p_has_video else 0
+            if p_has_video and p_vid_dur <= 0.5:
+                p_has_video = False
             is_active = (p_name == pm.slug)
             
             with st.container():

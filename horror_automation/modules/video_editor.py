@@ -9,6 +9,7 @@ import shutil
 import subprocess
 from pathlib import Path
 from typing import List, Dict, Any, Optional, Tuple
+from PIL import Image, ImageOps
 from horror_automation.config import (
     VIDEO_WIDTH,
     VIDEO_HEIGHT,
@@ -27,10 +28,22 @@ class VideoEditor:
         self.use_nvenc = self.ffmpeg_info.get("nvenc", False)
 
     def _get_encoder_args(self) -> List[str]:
-        """Returns hardware accelerated or CPU video encoder arguments."""
+        """Returns hardware accelerated or fast, low-memory CPU video encoder arguments."""
         if self.use_nvenc:
             return ["-c:v", "h264_nvenc", "-preset", "p4", "-cq", "22", "-pix_fmt", "yuv420p"]
-        return ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p"]
+        return ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-threads", "2", "-pix_fmt", "yuv420p"]
+
+    def _prepare_zoom_source(self, image_path: Path, prep_path: Path) -> Path:
+        """Pre-scales input image once to 2240x1260 (16:9) to avoid 4K FFmpeg CPU/RAM bottlenecks."""
+        try:
+            with Image.open(image_path) as im:
+                rgb_im = im.convert("RGB")
+                fitted = ImageOps.fit(rgb_im, (2240, 1260), method=Image.Resampling.LANCZOS)
+                fitted.save(prep_path, format="PNG")
+            return prep_path
+        except Exception as e:
+            logger.warning(f"Image pre-scale skipped for {image_path.name}: {e}")
+            return image_path
 
     def render_scene_clip(
         self,
@@ -43,59 +56,49 @@ class VideoEditor:
         Renders an animated Ken Burns video clip from a single image for the specified duration.
         """
         output_clip_path.parent.mkdir(parents=True, exist_ok=True)
-        total_frames = max(30, int(duration * VIDEO_FPS))
-        
+        total_frames = max(24, int(round(duration * VIDEO_FPS)))
+
+        prep_path = output_clip_path.with_suffix(".prep.png")
+        src_image = self._prepare_zoom_source(image_path, prep_path)
+
         # Always maintain a safe minimum zoom buffer (1.12+) so black edges are mathematically impossible
-        # Calculate progress factor (0.0 to 1.0)
         if motion_style == "zoom_out":
-            # Smoothly zooms out from 1.28 down to 1.14 (always stays well zoomed in)
-            zoom_expr = f"1.28 - 0.14*(on/{total_frames})"
+            zoom_expr = f"1.26 - 0.14*(on/{total_frames})"
             x_expr = "(iw-iw/zoom)/2"
             y_expr = "(ih-ih/zoom)/2"
         elif motion_style == "pan_right":
-            # Zoom locked at 1.24, camera smoothly pans right within safe inner 65% bounds
-            zoom_expr = "1.24"
+            zoom_expr = "1.22"
             x_expr = f"(iw-iw/zoom)*(0.20 + 0.60*(on/{total_frames}))"
             y_expr = "(ih-ih/zoom)/2"
         elif motion_style == "pan_left":
-            # Zoom locked at 1.24, camera smoothly pans left within safe inner 65% bounds
-            zoom_expr = "1.24"
+            zoom_expr = "1.22"
             x_expr = f"(iw-iw/zoom)*(0.80 - 0.60*(on/{total_frames}))"
             y_expr = "(ih-ih/zoom)/2"
         elif motion_style == "tilt_down":
-            # Subtle vertical pan down for creeping horror tension
-            zoom_expr = "1.22"
+            zoom_expr = "1.20"
             x_expr = "(iw-iw/zoom)/2"
             y_expr = f"(ih-ih/zoom)*(0.25 + 0.50*(on/{total_frames}))"
-        else: # Default zoom_in
-            # Smoothly zooms in from 1.14 up to 1.28
-            zoom_expr = f"1.14 + 0.14*(on/{total_frames})"
+        else:  # Default zoom_in
+            zoom_expr = f"1.12 + 0.14*(on/{total_frames})"
             x_expr = "(iw-iw/zoom)/2"
             y_expr = "(ih-ih/zoom)/2"
 
-        # Chain filters:
-        # 1. Scale image to 3840x2160 (4K) to give ultra-crisp resolution and zero edge distortion
-        # 2. zoompan with 1.14+ buffer
-        # 3. scale to 1920x1080
+        # Single-frame input (NO -loop 1) + pre-scaled 2240x1260 avoids 4K per-frame re-scaling & OOM
         filter_str = (
-            f"scale=3840:2160:force_original_aspect_ratio=increase,crop=3840:2160,"
-            f"zoompan=z='{zoom_expr}':x='{x_expr}':y='{y_expr}':d={total_frames}:s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:fps={VIDEO_FPS},"
-            f"trim=duration={duration},setpts=PTS-STARTPTS"
+            f"zoompan=z='{zoom_expr}':x='{x_expr}':y='{y_expr}':d={total_frames}:s={VIDEO_WIDTH}x{VIDEO_HEIGHT}:fps={VIDEO_FPS}"
         )
 
         cmd = [
-            "ffmpeg", "-y",
-            "-loop", "1",
-            "-i", str(image_path),
+            "ffmpeg", "-nostdin", "-y",
+            "-i", str(src_image),
             "-vf", filter_str,
-            "-t", str(duration),
-            "-r", str(VIDEO_FPS),
+            "-t", f"{duration:.3f}",
             *self._get_encoder_args(),
             str(output_clip_path)
         ]
 
         try:
-            res = subprocess.run(cmd, capture_output=True, text=True)
+            res = subprocess.run(cmd, stdin=subprocess.DEVNULL, capture_output=True, text=True)
             if res.returncode != 0:
                 logger.error(f"FFmpeg scene render error: {res.stderr}")
                 return False
@@ -103,6 +106,8 @@ class VideoEditor:
         except Exception as e:
             logger.error(f"Exception rendering scene clip: {e}")
             return False
+        finally:
+            prep_path.unlink(missing_ok=True)
 
     def render_full_video(
         self,
@@ -174,19 +179,19 @@ class VideoEditor:
         if res.returncode != 0:
             return False, f"Failed concatenating video clips: {res.stderr}"
 
-        # 3. Final Mux: Video + Mixed Audio + Subtitles
+        # 3. Final Mux: Video + Mixed Audio + Subtitles (write atomically to temp file first)
         if progress_callback:
             progress_callback(total_scenes, total_scenes, "Muxing final audio and burning subtitles...")
 
+        temp_final_out = temp_clips_dir / "final_mux.tmp.mp4"
         cmd_final = [
-            "ffmpeg", "-y",
+            "ffmpeg", "-nostdin", "-y",
             "-i", str(raw_video_path),
             "-i", str(mixed_audio_path)
         ]
 
         # Subtitle burning filter if requested
         if burn_subtitles and subtitle_path and subtitle_path.exists():
-            # Copy subtitle to temporary local directory with simple name to prevent Windows path escaping issues with spaces
             temp_sub = temp_clips_dir / "burn_sub.srt"
             shutil.copy2(subtitle_path, temp_sub)
             clean_sub_path = temp_sub.resolve().as_posix().replace(":", "\\:")
@@ -198,13 +203,17 @@ class VideoEditor:
         cmd_final.extend([
             "-c:a", "aac",
             "-b:a", "192k",
+            "-movflags", "+faststart",
             "-shortest",
-            str(output_video_path)
+            str(temp_final_out)
         ])
 
-        final_res = subprocess.run(cmd_final, capture_output=True, text=True)
-        if final_res.returncode != 0:
+        final_res = subprocess.run(cmd_final, stdin=subprocess.DEVNULL, capture_output=True, text=True)
+        if final_res.returncode != 0 or not temp_final_out.exists() or get_media_duration(temp_final_out) <= 0.5:
+            shutil.rmtree(temp_clips_dir, ignore_errors=True)
             return False, f"Final video muxing failed: {final_res.stderr}"
+
+        shutil.move(str(temp_final_out), str(output_video_path))
 
         # Clean up temporary clips
         shutil.rmtree(temp_clips_dir, ignore_errors=True)
